@@ -1,3 +1,5 @@
+_For a list of commands supported by Sextant, please see the [Sextant Command Glossary](https://github.com/Stickymaddness/Sextant/wiki/Sextant-command-glossary)_
+
 Create Sextant commands in VoiceAttack as follows:
 
 * Create a new VoiceAttack as normal
