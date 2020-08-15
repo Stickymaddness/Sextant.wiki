@@ -63,7 +63,7 @@ If you do not hear the voice line, it means that the `JournalDirectory` setting 
 ## Importing an expedition from Road to Riches
 
 * Make sure you have VoiceAttack running with Sextant correctly initialized
-* Plot a route using the [Road to Riches web tool](http://edtools.ddns.net/expl.php), **make sure to check** `Results in plain text`
+* Plot a route using the [Road to Riches web tool](https://edtools.cc/expl.php), **make sure to check** `Results in plain text`
 * Copy the entire route text to your clipboard
 * Run the `plan_expedition` command through voice attack, to tell Sextant to import the route data
 * Sextant should respond with `Expedition plotted. Route consists of x systems with y planets.` as well as giving a breakdown of the number of planets and systems in the route, and the types of planets
